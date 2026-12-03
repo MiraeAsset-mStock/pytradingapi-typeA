@@ -1,0 +1,1 @@
+# pytradingapi-typeA
