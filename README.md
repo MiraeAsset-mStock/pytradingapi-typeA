@@ -7,12 +7,12 @@ TradingAPI is a complete SDK that allows you to build a trading and investment p
 
 
 > [!IMPORTANT]
-> You can install the python client with below command. For requirements.txt file [refer here](https://github.com/MiraeAsset-mStock/pytradingapi-typeA/blob/main/requirements.txt).
+> You can install the python client with below command. For requirements.txt file [refer here](https://github.com/MiraeAsset-MAPS/pytradingapi-typeA/blob/main/requirements.txt).
 
 ```
 pip install -r requirements.txt
 
-pip install --upgrade mStock-TradingApi-A
+pip install --upgrade MAPS-TradingApi-A
 ```
 
 It is recommended to update 'pip' and `setuptools` to the latest version if you are facing any issues during installation
